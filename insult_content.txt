@@ -1,0 +1,206 @@
+# =============================================================
+# insult_content  --  word banks for The Bard's Tongue (one-off insults)
+# Drop into the HUD prim as a notecard named exactly:  insult_content
+# Edit freely in-world; the content script reloads on change.
+#
+# FORMAT -- each line is "tag|text".  No '|' inside the text.
+# The sentence FRAMES live in the script; this holds only the fillers.
+#
+# STACKED EPITHET   ->  "Thou {adj}, {adjc} {noun}!"
+#   adj|    single adjective
+#   adjc|   compound (hyphenated) adjective
+#   noun|   grotesque noun
+#   (the generator may alliterate -- pick adj/adjc/noun sharing a sound)
+#
+# BACKHANDED        ->  "{praise} -- {deflate}."   OR a whole 'anti' line
+#   praise|   an apparent compliment
+#   deflate|  the subverting turn that follows the dash
+#   anti|     a complete antithesis backhand (Churchill-style)
+#
+# ANTI-CLIMAX       ->  "{build}... {letdown}"      OR a whole 'under' line
+#   build|    a grand sweep that expects a grand object
+#   letdown|  the tiny deflation
+#   under|    a complete understatement barb (Parker-style)
+# =============================================================
+
+# ---------- STACKED EPITHET ----------
+adj|artless
+adj|base-born
+adj|beslubbering
+adj|churlish
+adj|clouted
+adj|craven
+adj|currish
+adj|dankish
+adj|doltish
+adj|fawning
+adj|froward
+adj|gaunt
+adj|gleeking
+adj|goatish
+adj|gormless
+adj|jarring
+adj|lumpish
+adj|mangy
+adj|mewling
+adj|paltry
+adj|paunchy
+adj|peevish
+adj|pribbling
+adj|puling
+adj|puny
+adj|qualling
+adj|rank
+adj|reeky
+adj|ruttish
+adj|saucy
+adj|sodden
+adj|sottish
+adj|spongy
+adj|surly
+adj|tottering
+adj|unwashed
+adj|villainous
+adj|wanton
+adj|weedy
+adj|yeasty
+
+adjc|beef-witted
+adjc|beetle-browed
+adjc|beetle-headed
+adjc|boil-brained
+adjc|clapper-clawed
+adjc|clay-brained
+adjc|common-kissing
+adjc|crook-pated
+adjc|dog-hearted
+adjc|dread-bolted
+adjc|elf-skinned
+adjc|flap-mouthed
+adjc|fly-bitten
+adjc|folly-fallen
+adjc|fool-born
+adjc|gallows-faced
+adjc|guts-griping
+adjc|half-faced
+adjc|hasty-witted
+adjc|hedge-born
+adjc|ill-nurtured
+adjc|knotty-pated
+adjc|milk-livered
+adjc|motley-minded
+adjc|onion-eyed
+adjc|plume-plucked
+adjc|pottle-deep
+adjc|pox-marked
+adjc|rough-hewn
+adjc|rump-fed
+adjc|sheep-biting
+adjc|swag-bellied
+adjc|toad-spotted
+adjc|weather-bitten
+
+noun|apple-john
+noun|barnacle
+noun|bladder
+noun|bugbear
+noun|canker-blossom
+noun|clack-dish
+noun|clotpole
+noun|coxcomb
+noun|cur
+noun|death-token
+noun|dewberry
+noun|draff-sack
+noun|flap-dragon
+noun|flax-wench
+noun|foot-licker
+noun|fustilarian
+noun|gallows-bird
+noun|gander
+noun|gudgeon
+noun|harpy
+noun|hedge-pig
+noun|horn-beast
+noun|jolthead
+noun|lewdster
+noun|lout
+noun|maggot-pie
+noun|malt-worm
+noun|mammet
+noun|measle
+noun|minnow
+noun|moldwarp
+noun|mooncalf
+noun|mumble-news
+noun|nut-hook
+noun|pignut
+noun|pig-man
+noun|pumpion
+noun|puttock
+noun|rampallian
+noun|ratsbane
+noun|scullion
+noun|scut
+noun|skainsmate
+noun|varlet
+noun|wagtail
+noun|whey-face
+noun|younker
+
+# ---------- BACKHANDED PRAISE ----------
+praise|Every hall is the gladder for thee
+praise|None brightens a room as thou dost
+praise|Thy company is a rare and singular gift
+praise|We count ourselves blessed in thee
+praise|There is no soul we would sooner see
+praise|Thou art much beloved in these parts
+praise|A finer fellow never drew breath
+praise|Thou art the very heart of every gathering
+praise|Thou hast a face that none forgets
+praise|Thou art spoken of far and wide
+praise|Thy coming is always an occasion
+praise|Thou hast a rare gift for company
+
+deflate|the moment the door has shut behind thee.
+deflate|and gladdest of all to see thee go.
+deflate|best of all in thine absence.
+deflate|as one is grateful for the easing of a toothache.
+deflate|chiefly when thou art elsewhere.
+deflate|and warmest at a distance of three fields.
+deflate|which is to say, in memory, and but faintly.
+deflate|the way one is fond of a storm, once it has passed.
+deflate|and thy leaving felt as a great mercy.
+deflate|though none can say quite why, nor for how long.
+
+anti|Thou hast every virtue I despise, and not one of the vice I admire.
+anti|There is much to be said for thee, and someone, somewhere, is doubtless saying it.
+anti|Thou art improved in every way but those that signify.
+anti|I should call thee a fool, but I would not so insult the fools.
+anti|Thou hast the rare gift of making every absence an improvement.
+anti|Few are thy equals, and fewer still thy admirers.
+anti|Thou art not as dull as folk say; thou art duller, and they are kind.
+anti|To know thee is to long for the days before.
+
+# ---------- ANTI-CLIMAX ----------
+build|Two thousand years of empires and of song, and the gods, in their wisdom, wrought
+build|All the patient labour of creation -- every star hung, every sea filled -- and at the last it gave us
+build|The heavens turned, the ages passed, whole kingdoms rose and crumbled to dust, to deliver unto us
+build|Generations of thy line strove and bled and dreamed, that they might one day bring forth
+build|A thousand poets sang of what a man might be, and then, as if in answer, in walked
+build|Mountains were raised and rivers carved and whole stars set alight, and for what? For
+
+letdown|thee.
+letdown|this.
+letdown|whatever it is we are looking at.
+letdown|that.
+letdown|thee, of all things.
+
+under|Thy wit runs the full gamut, from dull to duller.
+under|Thou hast hidden depths; I have merely never found the bottom of how shallow.
+under|A man of many talents, friend, and every one of them unobserved.
+under|Thou art not without admirers; they are simply not yet born.
+under|Thy verse is not to be set gently aside; it should be flung, and hard.
+under|Few have done so much, with so little, to so general a lack of notice.
+under|Thou wert touched by greatness once; it apologised and moved on.
+under|Thou art a head full of nothing, and it suits the rest of thee.

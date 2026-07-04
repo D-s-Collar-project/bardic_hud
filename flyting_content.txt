@@ -1,0 +1,58 @@
+# =============================================================
+# flyting_content  --  word banks for The Bard's Tongue (flyting)
+# Drop this into the HUD prim as a notecard named exactly:
+#     flyting_content
+# Edit freely in-world; the content script reloads on change.
+#
+# FORMAT -- each line is "tag|text".  No '|' inside the text.
+#   class|<rhyme>   begins a rhyme class; the setup/good/offm lines
+#                   that follow belong to it (until the next class).
+#   setup|<line>    a taunt the bard throws (ends on the class rhyme)
+#   good|<line>     a riposte that rhymes AND keeps the rhythm  (the win)
+#   offm|<line>     rhymes, but breaks the rhythm               (weak)
+#   offr|<line>     a sharp burn that does NOT rhyme; shared by all
+#                   classes (the off-rhyme decoy). May appear anywhere.
+#   Lines starting with # and blank lines are ignored.
+# =============================================================
+
+class|ame
+setup|You strut and crow as though you'd earned a name,
+setup|Each boast you bray brings your own house to shame,
+setup|Thy verse limps in, then leaves the hall the same,
+good|yet every hound out-sings your sorry game.
+good|but time will yawn and soon forget your name.
+good|a guttering wick out-glows your feeble flame.
+good|and twice as dull, and only half as tame.
+offm|and honestly your whole face is a shame.
+offm|well, you're the one who's also just the same.
+offm|yeah, and your mother, she is too to blame.
+
+class|ain
+setup|You pour out words like rain that floods the plain,
+setup|You flaunt your wit and strut it down the lane,
+setup|You claim a poet's heart, a scholar's brain,
+good|yet not one drop of sense survives the strain.
+good|and lose it somewhere south of your own brain.
+good|a leaking pail holds more than your spare brain.
+good|you'd labour, friend, to organise a stain.
+offm|and that is, honestly, a bit of a pain.
+offm|but you are also kind of really vain.
+offm|well anyway you also have no brain.
+
+class|ound
+setup|You swagger in and claim to hold your ground,
+setup|You bray your worth to all the souls around,
+good|yet at the first true jest you come unwound.
+good|the deepest thought in you was never found.
+good|a barrel makes a wiser, warmer sound.
+offm|and frankly you are not all that profound.
+offm|but you are also kind of not around.
+
+offr|and yet your wit still trips over its feet.
+offr|the crows compose a defter verse than you.
+offr|a turnip keeps a sharper point than this.
+offr|go home; the silence misses you the most.
+offr|your cleverest thought died hunting for the door.
+offr|even your echo left to find a friend.
+offr|a scarecrow holds the field with twice your nerve.
+offr|I've heard a kettle make a finer point.
